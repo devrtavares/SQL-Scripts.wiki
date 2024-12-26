@@ -1,4 +1,4 @@
-`sql
+```
 create table [abc]( id Int );
 Insert Into abc select 1
 Select * into #abc from [abc]
@@ -251,4 +251,4 @@ INSERT INTO @RESULT
   LEFT JOIN @ConstraintsProspect [PKS] ON [PKS].CONSTRAINT_TYPE = 'Primary Key' AND [PKS].OBJECT_ID = [T].TABLE_ID AND [PKS].COLUMN_NAME = [T].COLUMN_NAME
   LEFT JOIN @ConstraintsProspect [UQS] ON [UQS].CONSTRAINT_TYPE = 'Unique Key' AND [UQS].OBJECT_ID = [T].TABLE_ID AND [UQS].COLUMN_NAME = [T].COLUMN_NAME
 SELECT * FROM @RESULT
-`
+```
