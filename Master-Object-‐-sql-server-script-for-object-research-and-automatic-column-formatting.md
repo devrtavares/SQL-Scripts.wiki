@@ -1,4 +1,4 @@
-```
+```sql
 create table [abc]( id Int );
 Insert Into abc select 1
 Select * into #abc from [abc]
